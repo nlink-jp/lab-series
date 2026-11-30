@@ -19,3 +19,6 @@
 [submodule "m5-system-panel"]
 	path = m5-system-panel
 	url = https://github.com/nlink-jp/m5-system-panel.git
+[submodule "nagent"]
+	path = nagent
+	url = https://github.com/nlink-jp/nagent.git
