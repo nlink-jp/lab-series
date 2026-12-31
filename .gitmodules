@@ -22,3 +22,6 @@
 [submodule "nagent"]
 	path = nagent
 	url = https://github.com/nlink-jp/nagent.git
+[submodule "los"]
+	path = los
+	url = https://github.com/nlink-jp/los.git

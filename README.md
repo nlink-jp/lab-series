@@ -9,6 +9,7 @@ Experimental projects under active development by [nlink-jp](https://github.com/
 | Project | Description | Language |
 |---|---|---|
 | [llm-othello](https://github.com/nlink-jp/llm-othello) | Browser-based Othello against a local LLM — server-side move generation via OpenAI-compatible API | Go |
+| [los](https://github.com/nlink-jp/los) | Platform for autonomous workers that run day and night on timers and events — each follows procedures it may improve, uses MCP servers and disposable containers, and stays within the rules and daily budgets los enforces before every call. macOS and Linux | Go |
 | [m5-clock](https://github.com/nlink-jp/m5-clock) | NTP-synchronized digital clock for M5Stack Core2 — night mode, RTC backup, SD card config | C++ |
 | [m5-data-receiver](https://github.com/nlink-jp/m5-data-receiver) | Serverless AWS backend for m5-vehicle-logger — API Gateway + Lambda + S3 with deploy/destroy scripts | Bash/CFn |
 | [m5-system-panel](https://github.com/nlink-jp/m5-system-panel) | M5Stack BASIC as a desk panel for one Mac — CPU, GPU, memory and network from a menu-bar companion over encrypted Wi-Fi, buttons switch pages | Swift/C++ |
